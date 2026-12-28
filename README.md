@@ -1,5 +1,19 @@
 # spring_web
 
+> 보안 유지보수 (2026-12-28): 현재 예제는 JDK 21, Maven 3.9+, Jakarta Servlet 6.1/JSP 4.0 지원 컨테이너(예: Tomcat 11)를 기준으로 합니다.
+> 예전 Eclipse/Tomcat 8.5 설정 및 아래 설치 기록은 학습 아카이브로만 보존하며 현재 배포에 사용하지 마세요.
+
+## 현재 빌드 방법
+
+```sh
+cd sjb_page
+mvn clean verify
+```
+
+생성된 `target/controller-1.0.0-BUILD-SNAPSHOT.war`를 호환 컨테이너에 배포합니다. 공개 운영용으로 사용할 경우 별도의 최신 보안 검토가 필요합니다.
+
+## 이전 학습 기록
+
 ---
 
 - 목차
